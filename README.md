@@ -4,3 +4,4 @@ In this application, you’ll be able to :
 - Deposit money
 - Transfer money
 - Check statement of account and logout.
+*Open the .sln file using VS Community and run it to access the app*.
